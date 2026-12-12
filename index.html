@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undangan Pernikahan Wiro & Sinto – 17 Desember 2026</title>
+<meta property="og:title" content="Wiro & Sinto – Undangan Pernikahan">
+<meta property="og:description" content="Kamis, 17 Desember 2026. Kami mengundang Anda untuk hadir dan memberi doa restu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#14213d; --indigo2:#1d2f55; --gold:#d4af5f; --gold2:#f0d99a;
+  --ivory:#f7f1e3; --soga:#8a5a2b; --ink:#0c1427;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Jost','Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;background:var(--indigo);color:var(--ivory);line-height:1.7;overflow-x:hidden}
+.kawung{
+  background-color:var(--indigo);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23d4af5f' stroke-opacity='.13' stroke-width='1'%3E%3Cellipse cx='30' cy='15' rx='7' ry='13'/%3E%3Cellipse cx='30' cy='45' rx='7' ry='13'/%3E%3Cellipse cx='15' cy='30' rx='13' ry='7'/%3E%3Cellipse cx='45' cy='30' rx='13' ry='7'/%3E%3C/g%3E%3C/svg%3E");
+}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1}
+section{padding:84px 24px;text-align:center}
+.wrap{max-width:560px;margin:0 auto}
+.gold{color:var(--gold)}
+
+/* Cover */
+#cover{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px;text-align:center;
+  background:radial-gradient(ellipse at 50% 30%,#22386a 0%,var(--indigo) 60%,var(--ink) 100%);transition:transform 1s cubic-bezier(.7,0,.2,1)}
+#cover.open{transform:translateY(-100%)}
+#cover .moon{width:min(78vw,330px);filter:drop-shadow(0 0 40px rgba(240,217,154,.25))}
+#cover small{letter-spacing:.3em;font-size:.72rem;color:var(--gold2)}
+#cover h1{font-size:clamp(2.4rem,11vw,3.6rem);margin:6px 0 2px}
+#cover .to{margin:22px 0 4px;font-size:.85rem;color:#c9cfdf}
+#cover .guest{font-family:var(--serif);font-size:1.6rem;color:var(--gold2);margin-bottom:26px}
+.btn{display:inline-block;border:1px solid var(--gold);color:var(--ink);background:var(--gold);font:500 .9rem var(--sans);letter-spacing:.08em;padding:13px 30px;border-radius:999px;cursor:pointer;text-decoration:none;transition:background .25s,color .25s}
+.btn:hover,.btn:focus-visible{background:transparent;color:var(--gold2);outline:none}
+.btn.ghost{background:transparent;color:var(--gold2)}
+.btn.ghost:hover{background:var(--gold);color:var(--ink)}
+
+/* Hero */
+#hero{padding:0;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;position:relative;background:var(--ink)}
+#hero svg.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#hero .txt{position:relative;padding:0 24px 64px;background:linear-gradient(transparent,rgba(12,20,39,.92) 55%)}
+#hero .txt p.k{letter-spacing:.3em;font-size:.72rem;color:var(--gold2)}
+#hero h1{font-size:clamp(2.8rem,13vw,4.8rem);margin:10px 0}
+#hero h1 i{font-style:italic;color:var(--gold);font-size:.55em;display:block;margin:2px 0}
+#hero .date{font-family:var(--serif);font-size:1.35rem;font-style:italic;color:var(--gold2)}
+
+/* Ornament divider */
+.orn{display:flex;align-items:center;gap:14px;justify-content:center;margin:22px auto;max-width:280px;color:var(--gold)}
+.orn:before,.orn:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn:after{transform:scaleX(-1)}
+
+/* Salam */
+#salam p{color:#d8dcea}
+#salam .ayat{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--ivory);margin:18px 0}
+
+/* Couple */
+.couple h2{font-size:2.5rem;color:var(--gold2)}
+.couple .full{font-size:.9rem;color:#c9cfdf;margin-top:4px}
+.couple .amp{font-family:var(--serif);font-style:italic;font-size:3.4rem;color:var(--gold);margin:16px 0}
+.portrait{width:150px;height:190px;margin:0 auto 18px;border-radius:75px 75px 12px 12px;border:1px solid var(--gold);padding:6px;background:rgba(212,175,95,.06)}
+.portrait svg{width:100%;height:100%;border-radius:70px 70px 8px 8px;display:block}
+
+/* Countdown */
+#count{background:var(--ivory);color:var(--indigo)}
+#count h2{font-size:2.2rem;margin-bottom:22px}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:420px;margin:0 auto}
+.cd div{border:1px solid var(--soga);border-radius:10px;padding:14px 0}
+.cd b{display:block;font:600 2rem var(--serif)}
+.cd span{font-size:.75rem;color:var(--soga)}
+
+/* Acara */
+.card{border:1px solid rgba(212,175,95,.5);border-radius:18px;padding:30px 22px;margin:18px auto;max-width:420px;background:rgba(12,20,39,.55)}
+.card h3{font-size:2rem;color:var(--gold2);margin-bottom:6px}
+.card .d{font-family:var(--serif);font-size:1.3rem}
+.card p{color:#d8dcea;font-size:.95rem}
+.venue{margin-top:34px}
+.venue h3{font-size:1.7rem}
+.venue p{color:#d8dcea;margin:6px 0 18px}
+
+/* RSVP */
+form{max-width:420px;margin:24px auto 0;display:grid;gap:12px;text-align:left}
+label{font-size:.85rem;color:var(--gold2)}
+input,select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(212,175,95,.5);background:rgba(255,255,255,.06);color:var(--ivory);font:300 1rem var(--sans)}
+select option{color:#111}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+form .btn{justify-self:center;margin-top:6px}
+
+/* Gift */
+.gift{max-width:420px;margin:20px auto 0}
+.gift code{display:block;font:500 1.2rem var(--sans);letter-spacing:.08em;color:var(--gold2);margin:8px 0}
+
+footer{padding:56px 24px 90px;text-align:center;background:var(--ink)}
+footer h2{font-size:2.4rem;color:var(--gold2);margin:12px 0}
+footer p{color:#aab2c8;font-size:.9rem}
+
+#musicbtn{position:fixed;right:16px;bottom:16px;z-index:40;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:var(--ink);color:var(--gold2);font-size:1.1rem;cursor:pointer;display:none}
+#musicbtn.show{display:block}
+@media (prefers-reduced-motion:reduce){#cover{transition:none}html{scroll-behavior:auto}}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div id="cover">
+  <svg class="moon" viewBox="0 0 320 320" aria-hidden="true">
+    <defs>
+      <radialGradient id="mg" cx="45%" cy="40%"><stop offset="0" stop-color="#fff8dd"/><stop offset="1" stop-color="#d4af5f"/></radialGradient>
+    </defs>
+    <circle cx="160" cy="160" r="150" fill="none" stroke="#d4af5f" stroke-opacity=".35"/>
+    <circle cx="160" cy="160" r="128" fill="url(#mg)"/>
+    <!-- Gunungan / wayang-inspired mountain -->
+    <path d="M10 260 L90 170 L130 215 L190 140 L260 215 L310 170 L310 300 L10 300Z" fill="#14213d"/>
+    <path d="M10 285 L100 210 L150 250 L200 190 L310 270 L310 300 L10 300Z" fill="#0c1427"/>
+    <g fill="#d4af5f"><circle cx="160" cy="98" r="3"/><circle cx="110" cy="70" r="2"/><circle cx="215" cy="75" r="2"/></g>
+  </svg>
+  <small>THE WEDDING OF</small>
+  <h1>Wiro &amp; Sinto</h1>
+  <p class="to">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+  <p class="guest" id="guest">Tamu Undangan</p>
+  <button class="btn" id="openBtn" type="button">Buka Undangan</button>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <svg class="scene" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustrasi pengantin Jawa di bawah bulan purnama">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1427"/><stop offset=".55" stop-color="#1d2f55"/><stop offset="1" stop-color="#3b4f7e"/></linearGradient>
+      <radialGradient id="moon" cx="40%" cy="38%"><stop offset="0" stop-color="#fffbe9"/><stop offset="1" stop-color="#e9c97c"/></radialGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#f0d99a" stop-opacity=".5"/><stop offset="1" stop-color="#f0d99a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="kebaya" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f1e3"/><stop offset="1" stop-color="#d9cfae"/></linearGradient>
+      <linearGradient id="beskap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3b66"/><stop offset="1" stop-color="#10192f"/></linearGradient>
+    </defs>
+    <rect width="400" height="700" fill="url(#sky)"/>
+    <circle cx="200" cy="230" r="230" fill="url(#glow)"/>
+    <circle cx="200" cy="230" r="105" fill="url(#moon)"/>
+    <g fill="#fff" opacity=".8">
+      <circle cx="50" cy="80" r="1.5"/><circle cx="120" cy="140" r="1"/><circle cx="330" cy="90" r="1.5"/><circle cx="360" cy="190" r="1"/><circle cx="70" cy="250" r="1"/><circle cx="300" cy="300" r="1"/><circle cx="25" cy="170" r="1"/><circle cx="250" cy="40" r="1"/>
+    </g>
+    <!-- Mountains -->
+    <path d="M0 470 L90 360 L150 430 L240 330 L330 430 L400 380 L400 700 L0 700Z" fill="#17254a"/>
+    <path d="M0 520 L110 430 L190 500 L290 410 L400 500 L400 700 L0 700Z" fill="#0f1a35"/>
+    <!-- Hanging flowers -->
+    <g stroke="#d4af5f" stroke-width="1" fill="none" opacity=".7">
+      <path d="M0 0 Q60 70 20 160"/><path d="M400 0 Q340 70 380 160"/>
+    </g>
+    <g fill="#f0d99a"><circle cx="20" cy="160" r="5"/><circle cx="380" cy="160" r="5"/><circle cx="40" cy="105" r="4"/><circle cx="360" cy="105" r="4"/></g>
+
+    <!-- Groom (left) -->
+    <g transform="translate(110 330)">
+      <ellipse cx="42" cy="268" rx="62" ry="10" fill="#000" opacity=".35"/>
+      <path d="M6 268 L14 120 Q42 100 70 120 L78 268Z" fill="url(#beskap)" stroke="#d4af5f" stroke-width="1.2"/>
+      <path d="M42 112 L42 268" stroke="#d4af5f" stroke-width="1"/>
+      <g fill="#d4af5f"><circle cx="42" cy="140" r="2"/><circle cx="42" cy="170" r="2"/><circle cx="42" cy="200" r="2"/></g>
+      <path d="M6 215 L78 215 L84 268 L0 268Z" fill="#8a5a2b"/>
+      <path d="M6 215 L78 215" stroke="#f0d99a" stroke-width="2"/>
+      <circle cx="42" cy="80" r="26" fill="#e3b88f"/>
+      <path d="M14 70 Q42 22 70 70 L66 62 Q42 40 18 62Z" fill="#5a381c"/>
+      <path d="M14 66 Q42 28 70 66 L70 52 Q42 14 14 52Z" fill="#8a5a2b" stroke="#d4af5f"/>
+      <rect x="28" y="106" width="28" height="16" fill="#e3b88f"/>
+      <!-- Keris -->
+      <path d="M62 190 L74 150" stroke="#d4af5f" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <!-- Bride (right) -->
+    <g transform="translate(215 335)">
+      <ellipse cx="42" cy="263" rx="62" ry="10" fill="#000" opacity=".35"/>
+      <path d="M-4 263 L10 120 Q42 100 74 120 L88 263Z" fill="url(#kebaya)" stroke="#d4af5f" stroke-width="1.2"/>
+      <path d="M10 120 Q42 150 74 120 L74 150 Q42 175 10 150Z" fill="#e8dcb8"/>
+      <path d="M-4 200 L88 200 L94 263 L-10 263Z" fill="#8a5a2b"/>
+      <path d="M-4 200 L88 200" stroke="#f0d99a" stroke-width="2"/>
+      <g stroke="#f0d99a" stroke-opacity=".6" fill="none"><path d="M14 228 q14 -14 28 0 q14 -14 28 0"/><path d="M8 248 q17 -14 34 0 q17 -14 34 0"/></g>
+      <rect x="30" y="104" width="24" height="16" fill="#e3b88f"/>
+      <circle cx="42" cy="82" r="25" fill="#e3b88f"/>
+      <path d="M16 78 Q42 24 68 78 Q42 56 16 78Z" fill="#1a0f08"/>
+      <circle cx="42" cy="34" r="17" fill="#1a0f08"/>
+      <path d="M22 50 Q42 42 62 50" stroke="#d4af5f" stroke-width="3" fill="none"/>
+      <g fill="#f0d99a"><circle cx="30" cy="30" r="3"/><circle cx="42" cy="22" r="3"/><circle cx="54" cy="30" r="3"/></g>
+      <!-- Bouquet -->
+      <g transform="translate(-4 150)"><circle cx="0" cy="0" r="9" fill="#f7f1e3"/><circle cx="-8" cy="6" r="7" fill="#f0d99a"/><circle cx="7" cy="7" r="7" fill="#fff"/><path d="M0 12 L4 34" stroke="#4d7a52" stroke-width="3"/></g>
+    </g>
+  </svg>
+  <div class="txt">
+    <p class="k">KAMI MENIKAH</p>
+    <h1>Wiro <i>&amp;</i> Sinto</h1>
+    <p class="date">Kamis, 17 Desember 2026</p>
+  </div>
+</section>
+
+<!-- SALAM -->
+<section id="salam" class="kawung">
+  <div class="wrap reveal">
+    <p class="gold">Assalamu’alaikum Wr. Wb.</p>
+    <div class="orn">❖</div>
+    <p>Dengan memohon rahmat dan ridho Tuhan Yang Maha Esa, kami bermaksud menyelenggarakan pernikahan putra-putri kami.</p>
+    <p class="ayat">“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, agar kamu merasa tenteram kepadanya.”</p>
+    <p>— QS. Ar-Rum: 21</p>
+  </div>
+</section>
+
+<!-- MEMPELAI -->
+<section class="couple" style="background:var(--indigo2)">
+  <div class="wrap reveal">
+    <h2 style="font-size:1rem;letter-spacing:.3em;color:var(--gold)">MEMPELAI</h2>
+    <div class="orn">❖</div>
+
+    <div class="portrait">
+      <svg viewBox="0 0 150 190" aria-label="Ilustrasi Wiro">
+        <rect width="150" height="190" fill="#22386a"/>
+        <circle cx="75" cy="60" r="38" fill="#f0d99a" opacity=".25"/>
+        <path d="M10 190 Q20 120 75 112 Q130 120 140 190Z" fill="#10192f" stroke="#d4af5f"/>
+        <rect x="62" y="92" width="26" height="24" fill="#e3b88f"/>
+        <circle cx="75" cy="72" r="28" fill="#e3b88f"/>
+        <path d="M45 66 Q75 20 105 66 L105 50 Q75 6 45 50Z" fill="#8a5a2b" stroke="#d4af5f"/>
+      </svg>
+    </div>
+    <h2>Wiro Sableng</h2>
+    <p class="full">Putra dari Bapak &amp; Ibu (nama orang tua)</p>
+
+    <div class="amp">&amp;</div>
+
+    <div class="portrait">
+      <svg viewBox="0 0 150 190" aria-label="Ilustrasi Sinto">
+        <rect width="150" height="190" fill="#22386a"/>
+        <circle cx="75" cy="60" r="38" fill="#f0d99a" opacity=".25"/>
+        <path d="M10 190 Q20 120 75 112 Q130 120 140 190Z" fill="#f7f1e3" stroke="#d4af5f"/>
+        <rect x="64" y="94" width="22" height="22" fill="#e3b88f"/>
+        <circle cx="75" cy="76" r="26" fill="#e3b88f"/>
+        <path d="M49 72 Q75 24 101 72 Q75 50 49 72Z" fill="#1a0f08"/>
+        <circle cx="75" cy="30" r="17" fill="#1a0f08"/>
+        <g fill="#f0d99a"><circle cx="63" cy="26" r="3"/><circle cx="75" cy="18" r="3"/><circle cx="87" cy="26" r="3"/></g>
+      </svg>
+    </div>
+    <h2>Sinto Gendeng</h2>
+    <p class="full">Putri dari Bapak &amp; Ibu (nama orang tua)</p>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section id="count">
+  <div class="wrap reveal">
+    <h2>Menuju Hari Bahagia</h2>
+    <div class="cd" role="timer" aria-live="off">
+      <div><b id="d">0</b><span>Hari</span></div>
+      <div><b id="h">0</b><span>Jam</span></div>
+      <div><b id="m">0</b><span>Menit</span></div>
+      <div><b id="s">0</b><span>Detik</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACARA -->
+<section class="kawung">
+  <div class="wrap reveal">
+    <h2 style="font-size:1rem;letter-spacing:.3em;color:var(--gold)">RANGKAIAN ACARA</h2>
+    <div class="orn">❖</div>
+    <div class="card">
+      <h3>Akad Nikah</h3>
+      <p class="d">Kamis, 17 Desember 2026</p>
+      <p>Pukul 09.00 WIB – selesai</p>
+    </div>
+    <div class="card">
+      <h3>Resepsi</h3>
+      <p class="d">Kamis, 17 Desember 2026</p>
+      <p>Pukul 11.00 – 14.00 WIB</p>
+    </div>
+    <div class="venue">
+      <h3>Lokasi Acara</h3>
+      <p>(Nama gedung / rumah)<br>(Alamat lengkap, kota)</p>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Lokasi+Pernikahan" target="_blank" rel="noopener">Buka Google Maps</a>
+    </div>
+    <a class="btn" style="margin-top:22px" href="data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0ABEGIN:VEVENT%0ASUMMARY:Pernikahan Wiro %26 Sinto%0ADTSTART:20261217T020000Z%0ADTEND:20261217T070000Z%0ALOCATION:Lokasi Acara%0AEND:VEVENT%0AEND:VCALENDAR" download="pernikahan-wiro-sinto.ics">Simpan ke Kalender</a>
+  </div>
+</section>
+
+<!-- RSVP -->
+<section style="background:var(--indigo2)">
+  <div class="wrap reveal">
+    <h2 style="font-size:1rem;letter-spacing:.3em;color:var(--gold)">KONFIRMASI KEHADIRAN</h2>
+    <div class="orn">❖</div>
+    <p>Mohon konfirmasi kehadiran Anda agar kami dapat menyiapkan segalanya dengan baik.</p>
+    <form id="rsvp">
+      <div><label for="nama">Nama</label><input id="nama" required></div>
+      <div><label for="hadir">Kehadiran</label>
+        <select id="hadir"><option>Hadir</option><option>Tidak dapat hadir</option></select></div>
+      <div><label for="jml">Jumlah tamu</label><input id="jml" type="number" min="1" max="10" value="1"></div>
+      <div><label for="doa">Ucapan &amp; doa</label><textarea id="doa" rows="3"></textarea></div>
+      <button class="btn" type="submit">Kirim via WhatsApp</button>
+    </form>
+
+    <div class="gift">
+      <div class="orn">❖</div>
+      <p>Doa restu Anda adalah hadiah terbaik. Bila ingin memberi tanda kasih:</p>
+      <code>BANK (0000 0000 00)</code>
+      <p>a.n. Wiro Sableng</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#d4af5f"><ellipse cx="32" cy="16" rx="7" ry="13"/><ellipse cx="32" cy="48" rx="7" ry="13"/><ellipse cx="16" cy="32" rx="13" ry="7"/><ellipse cx="48" cy="32" rx="13" ry="7"/></g></svg>
+  <p>Merupakan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+  <h2>Wiro &amp; Sinto</h2>
+  <p>Wassalamu’alaikum Wr. Wb.</p>
+</footer>
+
+<button id="musicbtn" type="button" aria-label="Putar atau jeda musik">♪</button>
+<audio id="bgm" loop><!-- Tambahkan: <source src="musik.mp3" type="audio/mpeg"> --></audio>
+
+<script>
+// ====== EDIT DI SINI ======
+var WA_NUMBER = "6281234567890"; // nomor WhatsApp penerima RSVP (format 62...)
+var TARGET = new Date("2026-12-17T09:00:00+07:00");
+// ==========================
+
+// Nama tamu dari link: index.html?to=Budi+Santoso
+var to = new URLSearchParams(location.search).get("to");
+if (to) document.getElementById("guest").textContent = to;
+
+var cover = document.getElementById("cover"), bgm = document.getElementById("bgm"), mb = document.getElementById("musicbtn");
+document.body.style.overflow = "hidden";
+document.getElementById("openBtn").onclick = function () {
+  cover.classList.add("open");
+  document.body.style.overflow = "";
+  window.scrollTo(0, 0);
+  if (bgm.querySelector("source")) { mb.classList.add("show"); bgm.play().catch(function(){}); }
+};
+mb.onclick = function () { bgm.paused ? bgm.play() : bgm.pause(); };
+
+function tick() {
+  var t = Math.max(0, TARGET - new Date());
+  document.getElementById("d").textContent = Math.floor(t / 864e5);
+  document.getElementById("h").textContent = Math.floor(t / 36e5) % 24;
+  document.getElementById("m").textContent = Math.floor(t / 6e4) % 60;
+  document.getElementById("s").textContent = Math.floor(t / 1e3) % 60;
+}
+tick(); setInterval(tick, 1000);
+
+document.getElementById("rsvp").onsubmit = function (e) {
+  e.preventDefault();
+  var msg = "Halo, saya " + nama.value + ".\nKehadiran: " + hadir.value + "\nJumlah tamu: " + jml.value + "\nUcapan: " + doa.value;
+  window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
+};
+
+var io = new IntersectionObserver(function (es) {
+  es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } });
+}, { threshold: .15 });
+document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+</script>
+</body>
+</html>
